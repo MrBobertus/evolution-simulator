@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="80" height="80">
+  <defs>
+    <!-- Vibrant neon glow effect -->
+    <filter id="neon-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Holographic Trunk -->
+  <!-- Left Side -->
+  <path d="M 175 490 L 200 490 L 200 200 L 192 200 Z" fill="none" stroke="#10b981" stroke-width="2" opacity="0.3" />
+  <!-- Right Side -->
+  <path d="M 200 490 L 225 490 L 208 200 L 200 200 Z" fill="none" stroke="#10b981" stroke-width="2" opacity="0.2" />
+
+  <!-- Tier 4 (Bottom-most) -->
+  <g filter="url(#neon-glow)" opacity="0.15">
+    <path d="M 200 190 L 50 410 L 200 435 Z" fill="#10b981" />
+    <path d="M 200 190 L 350 410 L 200 435 Z" fill="#10b981" />
+  </g>
+  <path d="M 200 190 L 50 410 L 200 435 Z" fill="none" stroke="#34d399" stroke-width="3" opacity="0.4" />
+  <path d="M 200 190 L 350 410 L 200 435 Z" fill="none" stroke="#34d399" stroke-width="3" opacity="0.4" />
+
+  <!-- Tier 3 -->
+  <g filter="url(#neon-glow)" opacity="0.2">
+    <path d="M 200 120 L 70 320 L 200 345 Z" fill="#10b981" />
+    <path d="M 200 120 L 330 320 L 200 345 Z" fill="#10b981" />
+  </g>
+  <path d="M 200 120 L 70 320 L 200 345 Z" fill="none" stroke="#34d399" stroke-width="3" opacity="0.5" />
+  <path d="M 200 120 L 330 320 L 200 345 Z" fill="none" stroke="#34d399" stroke-width="3" opacity="0.5" />
+
+  <!-- Tier 2 -->
+  <g filter="url(#neon-glow)" opacity="0.25">
+    <path d="M 200 50 L 90 220 L 200 245 Z" fill="#10b981" />
+    <path d="M 200 50 L 310 220 L 200 245 Z" fill="#10b981" />
+  </g>
+  <path d="M 200 50 L 90 220 L 200 245 Z" fill="none" stroke="#34d399" stroke-width="3" opacity="0.6" />
+  <path d="M 200 50 L 310 220 L 200 245 Z" fill="none" stroke="#34d399" stroke-width="3" opacity="0.6" />
+
+  <!-- Tier 1 (Top) -->
+  <g filter="url(#neon-glow)" opacity="0.3">
+    <path d="M 200 10 L 120 120 L 200 140 Z" fill="#10b981" />
+    <path d="M 200 10 L 280 120 L 200 140 Z" fill="#10b981" />
+  </g>
+  <path d="M 200 10 L 120 120 L 200 140 Z" fill="none" stroke="#34d399" stroke-width="3" opacity="0.7" />
+  <path d="M 200 10 L 280 120 L 200 140 Z" fill="none" stroke="#34d399" stroke-width="3" opacity="0.7" />
+</svg>

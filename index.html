@@ -8,12 +8,47 @@
         <div id="main-window">
             <div id="configuration-panel">
                 <p>Configuration</p>
+
+                <p>Creature</p>
+                <label for="config-creature-amount">Creature Amount <span class="slider-value">50</span></label>
+                <input type="range" id="config-creature-amount" name="config-creature-amount" min="0" max="100" />
+
+                <p>Food</p>
+                <label for="config-food-amount">Food Start Amount <span class="slider-value">50</span></label>
+                <input type="range" id="config-food-amount" name="config-food-amount" min="0" max="100" />
+                <label for="config-food-spawnrate">Food Spawnrate <span class="slider-value">50</span></label>
+                <input type="range" id="config-food-spawnrate" name="config-food-spawnrate" min="0" max="1000" />
+                <label for="config-food-value">Food Value <span class="slider-value">50</span></label>
+                <input type="range" id="config-food-value" name="config-food-value" min="0" max="100" />
+
+                <p>Metabolic Cost</p>
+                <label for="config-metabolic-base">Base <span class="slider-value">50</span></label>
+                <input type="range" id="config-metabolic-base" name="config-metabolic-base" min="0" max="100" />
+                <label for="config-metabolic-speed">Speed <span class="slider-value">50</span></label>
+                <input type="range" id="config-metabolic-speed" name="config-metabolic-speed" min="0" max="100" />
+                <label for="config-metabolic-size">Size <span class="slider-value">50</span></label>
+                <input type="range" id="config-metabolic-size" name="config-metabolic-size" min="0" max="100" />
+
+                <p>Reproduction</p>
+                <label for="config-reproduction-threshold">Reproduction Threshold <span class="slider-value">50</span></label>
+                <input type="range" id="config-reproduction-threshold" name="config-reproduction-threshold" min="1" max="10" />
+                <label for="config-mutation-strength">Mutation Strength <span class="slider-value">50</span></label>
+                <input type="range" id="config-mutation-strength" name="config-mutation-strength" min="1" max="10" />
+
+                <p>Environment (Decoration)</p>
+                <label for="config-tree-amount">Tree Amount <span class="slider-value">50</span></label>
+                <input type="range" id="config-tree-amount" name="config-tree-amount" min="0" max="100" />
+
+                <button id="restart-button">Restart</button>
             </div>
             <div id="lab-panel">
-                <canvas id="bg-canvas"></canvas>
-                <canvas id="lab-canvas"></canvas>
+                <div id="lab-inner-panel">
+                    <canvas id="bg-canvas"></canvas>
+                    <canvas id="lab-canvas"></canvas>
+                </div>
             </div>
         </div>
+        <img id="tree-example" src="./tree.svg" hidden/>
     </body>
     <script src="script.js"></script>
 </html>
